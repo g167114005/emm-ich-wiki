@@ -13,11 +13,11 @@ figure{margin:20px 0}figcaption{font-size:14px;color:var(--mut)}
 .cards b{display:block;font-size:20px;color:var(--acc);margin-bottom:4px}.cards span{font-size:15px;color:var(--mut)}
 @media (max-width:600px){body{font-size:16px}h1{font-size:25px}header div,main{padding-left:16px;padding-right:16px}}</style></head><body><header><div><a href="../index.html">首頁</a><a href="../wiki-site/story.html">三分鐘看懂</a><a href="../wiki-site/index.html">Wiki 目錄</a><a href="https://github.com/g167114005/emm-ich-wiki">GitHub</a></div></header><main><h1>正文沒有明講：主模型漏掉四成出血</h1>
 <h2>問題是什麼</h2>
-<p>監測有沒有用，要看被監測的對象原本表現如何。正文把主模型描述為特異度、精確度、準確度較高的 FDA 核可模型 <span class="cite">fang2025 p.2</span>，但沒有在正文寫出敏感度；整體表現放在補充圖，本 wiki 沒有讀到補充資料。</p>
+<p>監測有沒有用，要看被監測的對象原本表現如何。正文把主模型描述為特異度、精確度、準確度較高的 FDA 核可模型 <span class="cite">fang2025 p.2</span>，但沒有在正文寫出敏感度數字；補充資料的圖說提到它的敏感度與 NPV 較低 <span class="cite">fang2025supp p.2</span>。</p>
 <h2>證據</h2>
 <ul>
 <li>由原文的個案數回推：敏感度 783/1315 = 59.5%，特異度 1544/1604 = 96.3% <span class="cite">自行重算</span>。</li>
-<li>回推值換算出的 NPV 與原文 Fig. 4a 三種盛行率的陰性長條一致，所以不是算錯分母。</li>
+<li>回推值換算出的 NPV 與原文 Fig. 4a 三種盛行率的陰性長條一致，所以不是算錯分母；補充資料 Supplementary Fig. 1 的敏感度長條也落在相近的位置（目測）。</li>
 <li>對照：商用系統的統合分析，敏感度合併估計 0.899 <span class="cite">alhasan2025 摘要</span>。</li>
 <li>另一個商用產品在 101,944 例的真實世界敏感度是 82.2% <span class="cite">chavoshi2025 摘要</span>。</li>
 <li>就算把紅燈的陰性病例全部重看，也只找回約 18% 到 19% 的漏診 <span class="cite">自行重算</span>。</li>

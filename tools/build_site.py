@@ -65,8 +65,8 @@ def main():
 npj Digital Medicine 2025;8:608（CC BY-NC-ND 4.0）。<a href="{DOI}">原文連結</a></p>
 <p>一組子模型替黑盒子 AI 亮信心燈號。這個 Wiki 整理它怎麼做、什麼時候有用，以及<b>燈號全綠、答案卻錯</b>的那 138 例。每個數字都標到原文頁碼或出處。</p>
 <table><tr><th>主模型</th><th>五個子模型</th><th>有出血</th><th>沒出血</th></tr>
-<tr><td>對</td><td>全部同意</td><td>632</td><td>847</td></tr><tr><td>對</td><td>部分同意</td><td>151</td><td>697</td></tr>
-<tr><td>錯</td><td>部分同意</td><td>415</td><td>39</td></tr><tr style="background:#F7ECEB"><td><b>錯</b></td><td><b>全部同意</b></td><td><b>117</b></td><td><b>21</b></td></tr></table>
+<tr><td>對</td><td>全部同意</td><td>632</td><td>847</td></tr><tr><td>對</td><td>未全部同意</td><td>151</td><td>697</td></tr>
+<tr><td>錯</td><td>未全部同意</td><td>415</td><td>39</td></tr><tr style="background:#F7ECEB"><td><b>錯</b></td><td><b>全部同意</b></td><td><b>117</b></td><td><b>21</b></td></tr></table>
 <p style="color:var(--mut);font-size:15px">個案數取自原文 p.2–3；資料出血比例 45%，高於一般臨床。</p>
 <div class="cards">
 <a href="wiki-site/story.html"><b>三分鐘看懂</b><span>問題、做法、結果，不用術語。</span></a>
