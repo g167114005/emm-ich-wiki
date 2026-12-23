@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>正文沒有明講：主模型漏掉四成出血</title><style>:root{--bg:#F6F3EC;--ink:#1A2331;--mut:#5A6475;--rule:#D8D2C5;--acc:#902626;--warn:#B3432A;--card:#FFFDF8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+header{border-bottom:1px solid var(--rule);background:var(--card)}header div,main{max-width:860px;margin:0 auto;padding:14px 24px}
+header a{margin-right:18px;font-weight:600}main{padding-top:28px;padding-bottom:80px}a{color:var(--acc)}
+h1{font-size:30px;line-height:1.3;margin:.2em 0 .6em}h2{font-size:21px;margin:1.8em 0 .5em;padding-bottom:4px;border-bottom:2px solid var(--rule)}h3{font-size:18px;margin:1.4em 0 .3em}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:1em 0;display:block;overflow-x:auto}th,td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+img{max-width:100%;height:auto;display:block;margin:16px 0 4px;border:1px solid var(--rule);border-radius:6px;background:#fff}
+.meta{font-size:14px;color:var(--mut);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 16px;margin-bottom:8px}.meta b{color:var(--ink)}
+.cite{font:12.5px ui-monospace,Consolas,monospace;color:var(--mut);background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:0 5px;white-space:nowrap}
+blockquote{margin:1em 0;padding:8px 16px;border-left:4px solid var(--warn);background:var(--card)}code{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:0 4px;font-size:.9em}
+figure{margin:20px 0}figcaption{font-size:14px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}.cards a{display:block;background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--acc);border-radius:8px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.cards b{display:block;font-size:20px;color:var(--acc);margin-bottom:4px}.cards span{font-size:15px;color:var(--mut)}
+@media (max-width:600px){body{font-size:16px}h1{font-size:25px}header div,main{padding-left:16px;padding-right:16px}}</style></head><body><header><div><a href="../index.html">首頁</a><a href="../wiki-site/story.html">三分鐘看懂</a><a href="../wiki-site/index.html">Wiki 目錄</a><a href="https://github.com/g167114005/emm-ich-wiki">GitHub</a></div></header><main><h1>正文沒有明講：主模型漏掉四成出血</h1>
+<h2>問題是什麼</h2>
+<p>監測有沒有用，要看被監測的對象原本表現如何。正文把主模型描述為特異度、精確度、準確度較高的 FDA 核可模型 <span class="cite">fang2025 p.2</span>，但沒有在正文寫出敏感度；整體表現放在補充圖，本 wiki 沒有讀到補充資料。</p>
+<h2>證據</h2>
+<ul>
+<li>由原文的個案數回推：敏感度 783/1315 = 59.5%，特異度 1544/1604 = 96.3% <span class="cite">自行重算</span>。</li>
+<li>回推值換算出的 NPV 與原文 Fig. 4a 三種盛行率的陰性長條一致，所以不是算錯分母。</li>
+<li>對照：商用系統的統合分析，敏感度合併估計 0.899 <span class="cite">alhasan2025 摘要</span>。</li>
+<li>另一個商用產品在 101,944 例的真實世界敏感度是 82.2% <span class="cite">chavoshi2025 摘要</span>。</li>
+<li>就算把紅燈的陰性病例全部重看，也只找回約 18% 到 19% 的漏診 <span class="cite">自行重算</span>。</li>
+</ul>
+<h2>報告者的看法</h2>
+<ul>
+<li>測試資料可能刻意收了較多困難病例，所以 59.5% <span class="cite">自行重算</span> 不能直接當成這個產品的臨床表現；原文沒有說明病例怎麼挑選。</li>
+<li>重點是：相對準確度增益最亮眼的 38.57% <span class="cite">fang2025 p.3</span>，來自「主模型說有出血」那一側，也就是<strong>減少誤報</strong>，不是找回漏掉的出血。對神經外科來說，漏診的代價比較高。</li>
+</ul>
+<h2>相關頁面</h2>
+<ul>
+<li><a href="prevalence-ppv-npv.html">盛行率、PPV 與 NPV</a>、<a href="silent-failures.html">沉默的失敗</a>、<a href="prevalence-mismatch.html">最有用的盛行率，不是急診的盛行率</a>、<a href="fang2025.html">EMM</a></li>
+</ul></main></body></html>

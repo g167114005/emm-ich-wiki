@@ -1,0 +1,13 @@
+key,file,doi,pmid,title
+fang2025,Fang2025_npjDigitMed_EMM.pdf,10.1038/s41746-025-02007-0,41102370,Automated real-time assessment of intracranial hemorrhage detection AI using an ensembled monitoring model (EMM)
+delgaizo2024,delgaizo2024.txt,10.1148/ryai.240067,39017032,Deep Learning to Detect Intracranial Hemorrhage in a National Teleradiology Program and the Impact on Interpretation Time.
+chavoshi2025,chavoshi2025.txt,10.1038/s41746-025-02244-3,41444826,Real-world performance evaluation of a commercial deep learning model for intracranial hemorrhage detection.
+savage2024,savage2024.txt,10.2214/AJR.24.31639,39230402,Prospective Evaluation of Artificial Intelligence Triage of Intracranial Hemorrhage on Noncontrast Head CT Examinations.
+takala2026,takala2026.txt,10.1038/s41598-026-54488-y,42185412,External validity of deep learning solution for spontaneous intracranial hemorrhage detection on head CT scans.
+akinci2026,akinci2026.txt,10.1007/s00234-026-04231-1,42909520,Real-world performance and misclassification patterns of deep learning for intracranial hemorrhage detection.
+rohren2025,rohren2025.txt,10.1016/j.acra.2025.07.055,40796469,Post-deployment Monitoring of AI Performance in Intracranial Hemorrhage Detection by ChatGPT.
+alhasan2025,alhasan2025.txt,10.1016/j.bas.2025.105866,41321766,Diagnostic performance and clinical applications of artificial intelligence for intracranial bleeding detection: A meta-analysis.
+choi2024,choi2024.txt,10.1038/s41598-024-73589-0,39333329,Impact of a deep learning-based brain CT interpretation algorithm on clinical decision-making for intracranial hemorrhage in the emergency department.
+sanchez2023,sanchez2023.txt,10.1016/j.xcrm.2023.101207,37769656,AI-clinician collaboration via disagreement prediction: A decision pipeline and retrospective analysis of real-world radiologist-AI interactions.
+cook2026,cook2026.txt,10.1016/j.mcpdig.2026.100342,41798256,State of the AI: Post-Deployment Monitoring of Radiology-Focused Internally Developed AI.
+dratsch2023,dratsch2023.txt,10.1148/radiol.222176,37129490,Automation Bias in Mammography: The Impact of Artificial Intelligence BI-RADS Suggestions on Reader Performance.
